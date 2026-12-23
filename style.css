@@ -41,7 +41,7 @@ p+p{margin-top:.8em}
 /* signature : le flacon */
 .compo{display:grid;grid-template-columns:minmax(220px,320px) 1fr;gap:clamp(2rem,6vw,6rem);align-items:center}
 .flacon svg{width:100%;height:auto;max-height:500px;display:block}
-.flacon .niv{transition:y .7s cubic-bezier(.3,.8,.3,1),height .7s cubic-bezier(.3,.8,.3,1),fill .5s}
+.flacon .niv{transition:y .7s cubic-bezier(.3,.8,.3,1),height .7s cubic-bezier(.3,.8,.3,1)}
 .note{margin-top:1.6rem}.note>span{display:block;font-weight:600;color:var(--prune);margin-bottom:.5rem}
 .note div{display:flex;flex-wrap:wrap;gap:.5rem}
 .note button{font:500 1rem/1 "Hanken Grotesk",sans-serif;padding:.7rem 1.1rem;border-radius:99px;border:1.5px solid var(--trait);background:#fff;color:var(--texte);cursor:pointer}
